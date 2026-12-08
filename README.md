@@ -1,235 +1,156 @@
-# 👋 Servus! I'm Charan Kumar Kharade 🚀
-
-### Data Analyst | Analytics Engineer | M.Sc. Software Technology 🎓
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat\&logo=linkedin)](https://www.linkedin.com/in/charan-kumar-kharade-b61208283/)
-[![Medium](https://img.shields.io/badge/Medium-Read--Blog-black?style=flat\&logo=medium)](https://medium.com/@charankumarkharade2003)
-[![Email](https://img.shields.io/badge/Email-Contact--Me-red?style=flat\&logo=gmail)](mailto:charankk8951@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-View--Projects-indigo?style=flat\&logo=react)](https://charankumarkharade.github.io/)
-
+# 👋 Servus! I'm Charan Kumar Kharade
+ 
+### AI Engineer | AI Agents · RAG · LangChain | SAP Joule Certified | M.Sc. Software Technology, HFT Stuttgart
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/charan-kumar-kharade-b61208283/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View--Projects-indigo?style=flat&logo=react)](https://charankumarkharade.github.io/)
+[![Medium](https://img.shields.io/badge/Medium-Read--Blog-black?style=flat&logo=medium)](https://medium.com/@charankumarkharade2003)
+[![Email](https://img.shields.io/badge/Email-Contact--Me-red?style=flat&logo=gmail)](mailto:charankk8951@gmail.com)
+ 
 ---
-
+ 
 ## 💫 About Me
-
-I'm a **Data Analyst / Analytics Engineer** with a background in software technology and data engineering.
-
-I recently completed my **M.Sc. Software Technology at HFT Stuttgart** with an overall grade of **1.5**, alongside practical experience working with business, marketing, transactional, and cloud data.
-
-My current professional work focuses on **SQL, BigQuery, GCP, GA4, advertising platforms, attribution analysis, data quality, and business analytics**, while my data engineering background gives me a strong foundation in ETL, data modeling, and data pipelines.
-
-* 💼 **Currently:** Junior Data Analyst at **DataVinci Private Limited**
-* 🎓 **Education:** M.Sc. Software Technology — HFT Stuttgart, **Grade 1.5**
-* 🏆 **Scholarship:** HFT Studienstiftung scholarship recipient
-* 📊 **Focus:** Data Analytics · Analytics Engineering · Data Engineering · Business Intelligence
-* ☁️ **Cloud:** GCP / BigQuery · Azure
-* 🧠 **Interests:** Data Platforms · Cloud Analytics · Data Modeling · Applied AI
-* 🇬🇧 **English:** Fluent
-* 🇩🇪 **German:** B1 — actively improving
-
-I enjoy working at the intersection of **data engineering, analytics, and business**, turning raw and fragmented data into reliable datasets and useful insights.
-
+ 
+I build **AI agents and RAG applications**, and I'm bringing them into the **SAP** world.
+ 
+I'm an **M.Sc. Software Technology** graduate from **HFT Stuttgart** (grade 1.5) and **SAP Joule Studio Developer certified**. I'm looking for my first role in **AI or SAP**, helping companies use AI in their business processes, with guardrails and a human in control.
+ 
+* 🤖 **Focus:** AI agents · RAG · LLM applications · AI in SAP business processes
+* 🧩 **SAP:** Joule certified · learning SAP BTP, AI Core and Generative AI Hub
+* 📜 **Next certification:** LangChain Certified Agent Engineer
+* 🏆 **Thesis:** 1st Prize, Graph Drawing Contest 2026
+* 📍 **Location:** Mannheim, Germany · available immediately · open to roles across Germany
+* 🌍 **Languages:** English (fluent) · German (B1)
+ 
 ---
-
-## 🚀 What I've Been Building
-
-### 🕸️ [Dynamic Voting Patterns]([https://github.com/CharanKumarKharade/eurovision-viz](https://github.com/CharanKumarKharade/eurovision-visualisation)
-
-**GD Contest 2026 — Academic Research Project**
-
-A network visualization project exploring how Eurovision voting patterns change over time.
-
-I transformed historical Eurovision voting data into temporal network structures and used **Python, NetworkX, and community detection techniques** to analyze and visualize changes in voting relationships.
-
-**Tech:** Python · Pandas · NetworkX · Streamlit · Data Visualization · Network Analysis
-
+ 
+## 🚀 Currently Building: Procurement AI Suite
+ 
+Two connected projects that bring AI into the procure-to-pay process.
+ 
+### 📄 Procurement Document Assistant
+A RAG application that answers questions from purchasing policies and supplier contracts.
+* Answers cite the source file and page
+* Refuses to answer when the information is not in the documents
+ 
+### 🛒 Procurement AI Agent
+An agent that checks purchase orders and supplier data against company policies (using the Document Assistant).
+* Human approval before any change
+* GDPR-aware guardrails
+ 
+**Tech:** Python · LangChain · RAG · LLM APIs
+**Next step:** moving both projects onto **SAP BTP**, **SAP HANA Cloud** and **Generative AI Hub**
+ 
+🔗 *Repositories coming soon*
+ 
 ---
-
+ 
+## 🏆 Featured Projects
+ 
+### 🕸️ [Dynamic Voting Patterns](https://github.com/CharanKumarKharade/eurovision-visualisation)
+**Master's thesis · 1st Prize, Graph Drawing Contest 2026**
+ 
+A network visualisation of how Eurovision voting patterns change over time. I turned historical voting data into temporal network structures and used community detection to show how voting relationships shift.
+ 
+**Tech:** Python · Pandas · NetworkX · Community Detection · Streamlit · Network Analysis
+ 
+### 🌡️ Room Occupancy & Heating Optimisation
+**3rd Prize, HFT Stuttgart Hackathon 2025 (team of 3)**
+ 
+A system that uses sensor data to detect room occupancy and optimise heating.
+ 
+---
+ 
+## 📊 Earlier Data Projects
+ 
 ### 🚕 [Uber Real-Time Trip Analytics](https://github.com/CharanKumarKharade/real-time-trip-analytics)
-
-**Real-Time Data Engineering Project**
-
-An end-to-end simulation of real-time trip analytics designed around streaming transportation data.
-
-The project explores how streaming events can be processed through a modern data pipeline and transformed into structured datasets for analytics.
-
+An end-to-end simulation of real-time trip analytics, processing streaming events into structured datasets.
 **Tech:** Azure Event Hubs · PySpark · Delta Lake · Medallion Architecture · Python
-
----
-
+ 
 ### 📈 [E-Commerce Performance Dashboard](https://github.com/CharanKumarKharade/e-commerce-sales-dashboard)
-
-**Business Intelligence & Data Modeling**
-
-An e-commerce analytics project focused on transforming transactional data into an interactive business intelligence solution.
-
-The project applies dimensional modeling and analytical transformations to support reporting on sales performance and customer behavior.
-
-**Tech:** Power BI · DAX · SQL · Star Schema · Data Modeling
-
+A business intelligence solution built on dimensional modelling of transactional data.
+**Tech:** Power BI · DAX · SQL · Star Schema
+ 
 ---
-
-## 💼 Professional Experience
-
-### 📊 Junior Data Analyst — DataVinci Private Limited
-
-**2026 – Present**
-
-Working with business, marketing, advertising, CRM, and transactional datasets to support data-driven decision making.
-
-#### Key areas of work
-
-* Writing and optimizing **SQL queries in BigQuery** for business analysis and reporting.
-* Working with **GCP and BigQuery-based data pipelines**.
-* Analyzing data from **GA4, Google Ads, Meta Ads, CRM, Stripe, and affiliate platforms**.
-* Investigating **marketing attribution and conversion discrepancies** across platforms.
-* Building and validating datasets for **Looker Studio and business reporting**.
-* Performing **data quality checks, reconciliation, and root-cause analysis**.
-* Supporting **ERP and data migration** workflows.
-* Working with historical and incremental data loads.
-* Analyzing customer purchases, revenue, subscriptions, and payment behavior.
-* Supporting client-facing analytics and communicating findings with business stakeholders.
-
+ 
+## 💼 Experience
+ 
+### 📊 Marketing Analyst — Datavinci
+**Jul 2026 – Sep 2026**
+ 
+* Built data pipelines on **GCP / BigQuery** and integrated **10+ advertising and business platforms** (GA4, Google Ads, Meta Ads, CRM, Stripe, affiliate platforms).
+* Led the migration of **Brightpearl ERP data from Azure to GCP**.
+* Automated reporting with **Claude and MCP**.
+* Investigated attribution and conversion discrepancies, and ran data quality checks and root-cause analysis.
+ 
+### 🧑‍💻 Full Stack Developer Intern — LueurTech Software Solutions
+**2024**
+ 
 ---
-
-### 🧑‍💻 Junior Data Engineer — LueurTech
-
-**2024 – 2025**
-
-Worked on data engineering tasks involving ETL processes, SQL transformations, and PySpark.
-
-* Developed data transformation workflows using **PySpark and SQL**.
-* Worked with structured datasets and relational data models.
-* Applied **Star Schema** concepts for analytical workloads.
-* Performed data validation, debugging, and transformation checks.
-* Collaborated with senior engineers to improve data processing workflows.
-
----
-
+ 
 ## 🛠️ Tech Stack
-
-### 📊 Data Analytics
-
-`SQL` · `BigQuery` · `GA4` · `Google Ads` · `Meta Ads` · `Looker Studio` · `Power BI` · `DAX`
-
-### ⚙️ Data Engineering
-
-`Python` · `PySpark` · `ETL / ELT` · `Data Modeling` · `Star Schema` · `Medallion Architecture`
-
-### ☁️ Cloud & Data Platforms
-
-`Google Cloud Platform` · `BigQuery` · `Azure` · `Azure Data Factory` · `Databricks`
-
-### 🐍 Python
-
-`Pandas` · `NumPy` · `Data Processing` · `Data Analysis`
-
-### 📈 Visualization
-
-`Looker Studio` · `Power BI` · `Tableau` · `Streamlit` · `NetworkX`
-
-### 🔧 Development & Tools
-
+ 
+### 🤖 AI & LLMs
+`Python` · `LangChain` · `RAG` · `LLM APIs` · `AI Agents` · `Claude / MCP`
+ 
+### 🧩 SAP
+`SAP Joule` · `SAP BTP` · `SAP AI Core` · `Generative AI Hub` · `BPMN` · `SAP Signavio`
+ 
+### ☁️ Data & Cloud
+`SQL` · `BigQuery` · `Google Cloud Platform` · `Azure` · `Pandas` · `NetworkX`
+ 
+### 📈 Visualisation
+`Streamlit` · `Looker Studio` · `Power BI`
+ 
+### 🔧 Tools
 `Git` · `GitHub` · `Docker` · `Jupyter` · `VS Code`
-
-### 🧪 Currently Exploring
-
-`dbt` · `Apache Airflow` · `Apache Spark` · `LLM APIs` · `RAG` · `Vector Databases`
-
+ 
 ---
-
+ 
+## 📜 Certifications
+ 
+* ✅ **SAP Joule Studio Developer**
+* ✅ **Microsoft Azure Data Fundamentals (DP-900)**
+* ✅ **DataCamp: SQL Intermediate**
+* ⏳ **LangChain Certified Agent Engineer** (in preparation)
+ 
+---
+ 
 ## 🎓 Education
-
-### Hochschule für Technik Stuttgart — HFT Stuttgart
-
-**M.Sc. Software Technology**
-
-🇩🇪 Stuttgart, Germany
-**Overall Grade: 1.5**
-**Graduated: 2026**
-
-🏆 **HFT Studienstiftung Scholarship Recipient**
-
-The program included work across:
-
-* Software Engineering
-* Data Engineering
-* Data Analytics
-* Cloud Technologies
-* Distributed Systems
-* Applied AI
-
+ 
+### M.Sc. Software Technology — HFT Stuttgart
+**Graduated 2026 · Overall grade 1.5**
+🏆 HFT Studienstiftung scholarship recipient
+ 
+Coursework included Software Engineering, Modern Distributed Systems, Business Process Technology (BPMN, SAP Signavio), Database Systems and Scrum.
+ 
+### BCA — Bengaluru North University
+**2021 – 2024** · 🏆 Best Student of the Year
+ 
 ---
-
-### 🎓 Bachelor's Degree
-
-**BCA — Bengaluru North University**
-
-**2021 – 2024**
-
-🏆 **Best Student of the Year — 2021–2024**
-
----
-
-## 🏆 Achievements & Community
-
-* 🥉 **3rd Prize — HFT Stuttgart Hackathon 2025**
-
-  * Developed an energy optimization solution using sensor data.
-* 🎓 **HFT Studienstiftung Scholarship Recipient**
-* 🕸️ **GD Contest 2026 — Dynamic Voting Pattern Visualization**
-* 🤝 **Cre8 Café — HFT Stuttgart**
-* 🤝 **NSS Volunteer**
-
----
-
-## 📚 Currently Learning
-
-I'm continuously expanding my data engineering and analytics skill set.
-
+ 
+## 📚 Learning Path
+ 
 ```text
-SQL & BigQuery
+LangChain Academy
       ↓
-Analytics Engineering
+LangChain Certified Agent Engineer
       ↓
-Python & Data Pipelines
+SAP BTP · AI Core · Generative AI Hub
       ↓
-dbt / Airflow
+SAP Generative AI certification
       ↓
-Cloud Data Engineering
-      ↓
-Applied AI & Data Applications
+Procurement AI Suite on SAP BTP
 ```
-
-My goal is to become stronger at building **end-to-end data solutions** — from raw data ingestion and transformation to analytics, visualization, and business insights.
-
+ 
 ---
-
-## 🌍 Areas of Interest
-
-I'm interested in opportunities involving:
-
-* 📊 Data Analytics
-* ⚙️ Analytics Engineering
-* 🏗️ Data Engineering
-* ☁️ Cloud Data Platforms
-* 📈 Business Intelligence
-* 🔄 ETL / ELT Pipelines
-* 🧮 Data Modeling
-* 🤖 Applied AI & Data Applications
-
----
-
+ 
 ## 📫 Let's Connect
-
-I'm always happy to connect with people working in **data, analytics, cloud engineering, and applied AI**.
-
-Whether it's discussing a data problem, cloud architecture, analytics project, or an interesting dataset — feel free to reach out.
-
+ 
+I'm happy to connect with people working on **AI agents, generative AI and SAP**.
+ 
 **[LinkedIn](https://www.linkedin.com/in/charan-kumar-kharade-b61208283/)** ·
-**[Medium](https://medium.com/@charankumarkharade2003)** ·
 **[Portfolio](https://charankumarkharade.github.io/)** ·
+**[Medium](https://medium.com/@charankumarkharade2003)** ·
 **[Email](mailto:charankk8951@gmail.com)**
-
----
-
-### 🚀 *Turning data into decisions, one query at a time.*
+ 
