@@ -149,7 +149,7 @@ Procurement AI Suite on SAP BTP
  
 I'm happy to connect with people working on **AI agents, generative AI and SAP**.
  
-**[LinkedIn](https://www.linkedin.com/in/charan-kumar-kharade-b61208283/)** ·
+**[LinkedIn](https://www.linkedin.com/in/ckk2003/)** ·
 **[Portfolio](https://charankumarkharade.github.io/)** ·
 **[Medium](https://medium.com/@charankumarkharade2003)** ·
 **[Email](mailto:charankk8951@gmail.com)**
